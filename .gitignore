@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+prints/
+prints-cortados/
+*.pdf
+*.docx
+diagrama-casos-de-uso.png
